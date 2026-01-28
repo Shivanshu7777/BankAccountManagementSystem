@@ -1,18 +1,35 @@
-## Getting Started
+# Bank Account Management System
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+This project is a simple Java application developed to demonstrate
+core Object-Oriented Programming (OOP) concepts.
 
-## Folder Structure
+## OOP Concepts Used
+- Encapsulation
+- Inheritance
+- Polymorphism
 
-The workspace contains two folders by default, where:
+## Project Description
+The system manages different types of bank accounts such as:
+- Savings Account
+- Checking Account
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+Each account type shares common behavior through an abstract base class
+and implements its own specific logic.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+## Technologies Used
+- Java
+- VS Code
+- Git & GitHub
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## How to Run the Project
+1. Clone the repository
+2. Open the project in VS Code
+3. Go to the `src` folder
+4. Compile the code:
+5. Run the program:
 
-## Dependency Management
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+
+
+## Author
+Shivanshu Sharma
